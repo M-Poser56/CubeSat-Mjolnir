@@ -6,9 +6,9 @@ Thanks to the team at StratoStar coming across the LinkedIn post for the Mk.I pr
 
 The CubeSat launched on November 16th 2026 from Omaha Nebraska, collecting flight data for the entire duration of the flight, as well as capturing photos every 2 minutes. This is summarized in the flight data report, and all photos and collected flight data are available in this repo. Below is a photo captured by the StratoStar team near apogee, of the Mk.II model on the balloon flight chassis.
 
-![Mjolnir CubeSat Mk.II][GreatBlueYonder.jpg]
+![Mjolnir CubeSat Mk.II](GreatBlueYonder.jpg)
 
 # Mjolnir Mk.I
 The Mjolnir CubeSat is a 10cm by 10cm by 10cm (1U) microsatellite complete with an onboard flight computer, sensor telemetry, radio module, a camera module, custom onboard BMS, onboard attitude control via reaction wheels and custom motor control PCB. It also features a custom groundstation application which connects to an Arduino Uno 
 
-![Mjolnir CubeSat Mk.I][MkI-Photos/LinkedIn_Post/Mjolnir.jpg]
+![Mjolnir CubeSat Mk.I](MkI-Photos/LinkedIn_Post/Mjolnir.jpg)
