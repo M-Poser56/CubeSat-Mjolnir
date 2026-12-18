@@ -1,4 +1,4 @@
-# CubeSat-Mjolnir Project
+## CubeSat-Mjolnir Project
 Repository for the Mjolnir CubeSat personal project, tracking all code, photos, design/flight reports, and design material. As of November 2026, both a Mk.I iteration (initial project) and a Mk.II iteration (high altitude balloon flight variant) have been completed, with more details below!
 
 # Mjolnir Mk.II
